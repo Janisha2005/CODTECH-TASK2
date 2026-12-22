@@ -1,22 +1,32 @@
-##### Name: Janisha S 
-##### Company: CODTECH IT SOLUTIONS
-##### ID:CT08DS643
-##### Domain: Data Science
-##### Duration:12th December 2024 To 12th January 2024
-##### Mentor: Neela Santhosh Kumar
+# Salary Prediction Using Linear Regression
 
-## Overview of the project
-### Project: Linear Regression Using Salary Dataset
-### Objective:
-##### The objective of linear regression using a salary dataset is to predict salaries based on experience and understand the relationships between variables, quantify their impact on salary, and identify trends to support fair and informed decision-making.
-### Key Activities: 
-##### Data Cleaning: Handling missing and duplicate values
-##### Data Visualization: Visualizing the datas in charts
-##### Train Test: Use the train test function to train and test the datas
-##### Pridict Salary: Predict the salary using linear regression model
-### Technologies Used:
-##### Python: Programming language
-##### Pandas: Used for data manipulatinu
-##### Numpy: Used for handling numerical values
-##### Sklearn: Used for linear regression and train test functions
-##### Matplotlib: Used to visualize the datas in charts 
+A beginner-level supervised learning task that applies Linear Regression to estimate salary from years of experience.
+
+## Objective
+
+Explore the relationship between experience and salary, fit a linear regression model, and use the fitted model to generate salary estimates.
+
+## Workflow
+
+1. Load and inspect the salary dataset.
+2. Check data quality and prepare the input and target variables.
+3. Split the data into training and test sets.
+4. Fit a Linear Regression model.
+5. Generate predictions and inspect model behaviour.
+
+## Tools
+
+Python, Pandas, NumPy, Scikit-learn, Matplotlib, Jupyter Notebook.
+
+## Project File
+
+- [Linear Regression.ipynb](./Linear%20Regression.ipynb)
+
+## Internship Context
+
+CODTECH IT Solutions · Data Science Internship  
+Duration recorded in the internship materials: 12 December 2024 – 12 January 2025.
+
+## Author
+
+Janisha S · [GitHub](https://github.com/Janisha2005) · [LinkedIn](https://www.linkedin.com/in/s-janisha)
